@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="172" viewBox="0 0 800 172" role="img" aria-labelledby="title desc"><title id="title">The forcing sizes for a line with exactly one marked point</title><desc id="desc">In the eight-point space all seven sizes from one to seven force a line with exactly one marked point. Zero and eight admit no such line.</desc><rect width="100%" height="100%" fill="#f8f6ef"/><g font-family="DejaVu Sans, sans-serif">
+<text x="30" y="38" text-anchor="start" font-size="21" fill="#18343b" font-weight="700">Which sizes force one marked point on a line?</text>
+<rect x="36" y="64" width="40" height="40" rx="6" fill="none" stroke="#466067" stroke-width="2"/>
+<text x="56" y="92" text-anchor="middle" font-size="20" fill="#18343b" font-weight="700">0</text>
+<rect x="122" y="64" width="40" height="40" rx="6" fill="#196d80"/>
+<text x="142" y="92" text-anchor="middle" font-size="20" fill="white" font-weight="700">1</text>
+<rect x="208" y="64" width="40" height="40" rx="6" fill="#196d80"/>
+<text x="228" y="92" text-anchor="middle" font-size="20" fill="white" font-weight="700">2</text>
+<rect x="294" y="64" width="40" height="40" rx="6" fill="#196d80"/>
+<text x="314" y="92" text-anchor="middle" font-size="20" fill="white" font-weight="700">3</text>
+<rect x="380" y="64" width="40" height="40" rx="6" fill="#196d80"/>
+<text x="400" y="92" text-anchor="middle" font-size="20" fill="white" font-weight="700">4</text>
+<rect x="466" y="64" width="40" height="40" rx="6" fill="#196d80"/>
+<text x="486" y="92" text-anchor="middle" font-size="20" fill="white" font-weight="700">5</text>
+<rect x="552" y="64" width="40" height="40" rx="6" fill="#196d80"/>
+<text x="572" y="92" text-anchor="middle" font-size="20" fill="white" font-weight="700">6</text>
+<rect x="638" y="64" width="40" height="40" rx="6" fill="#196d80"/>
+<text x="658" y="92" text-anchor="middle" font-size="20" fill="white" font-weight="700">7</text>
+<rect x="724" y="64" width="40" height="40" rx="6" fill="none" stroke="#466067" stroke-width="2"/>
+<text x="744" y="92" text-anchor="middle" font-size="20" fill="#18343b" font-weight="700">8</text>
+<text x="56" y="140" text-anchor="middle" font-size="15" fill="#18343b" font-weight="400">empty</text>
+<text x="400" y="140" text-anchor="middle" font-size="16" fill="#196d80" font-weight="700">both colours occur</text>
+<text x="744" y="140" text-anchor="middle" font-size="15" fill="#18343b" font-weight="400">full</text>
+</g></svg>
